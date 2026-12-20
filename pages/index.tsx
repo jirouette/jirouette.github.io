@@ -15,7 +15,6 @@ export default function Home() {
   return (
     <div className={styles.portfolio}>
       <Head>
-        <html lang="fr" />
         <title>{content.title}</title>
         <link rel="icon" href="/favicon.ico" />
         {Object.keys(content.meta).map((key, _) => {
